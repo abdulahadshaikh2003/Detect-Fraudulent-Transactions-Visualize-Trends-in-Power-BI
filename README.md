@@ -62,9 +62,6 @@ The aim is to provide actionable insights for fraud prevention teams by identify
 - Create **drill-through detail pages** for fraud transactions.
 - Set up **alerts** for unusual spikes in fraud count.
 
-## Dashboard Preview
-![Power BI Dashboard Screenshot](dashboard.png)
-
 ## Tools & Technologies
 - **Power BI** → Data visualization & dashboard creation.
 - **Power Query** → Data cleaning and transformation.
